@@ -1,0 +1,15 @@
+# Local input data and generated analyses
+data/*
+!data/README.md
+outputs/
+**/*PRIVATE*
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+secrets.toml
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store

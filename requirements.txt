@@ -1,0 +1,18 @@
+# Direct dependencies used by the publication notebook.
+# See environment-reference.txt for the original recorded versions.
+numpy
+pandas
+scipy
+scikit-learn
+xarray
+netCDF4
+dask
+pyproj
+geopandas
+rasterio
+rioxarray
+matplotlib
+seaborn
+statsmodels
+jupyterlab
+ipykernel
